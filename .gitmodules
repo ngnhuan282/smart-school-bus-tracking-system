@@ -1,0 +1,6 @@
+[submodule "ssb-fe"]
+	path = ssb-fe
+	url = https://github.com/ngnhuan282/ssb-fe.git
+[submodule "ssb-be"]
+	path = ssb-be
+	url = https://github.com/ngnhuan282/ssb-be.git
